@@ -1,32 +1,15 @@
-<div align="center">
-
-![Tinaht Technology Services](https://raw.githubusercontent.com/tinaht-io/.github/main/banner.png)
-
 # Tinaht Technology Services
 
-**One team. Five specialties. Built for startups and SMBs.**
+Managed IT, AI automation and hosting for small businesses across New England. We're based in Littleton, MA.
 
-[![Website](https://img.shields.io/badge/Website-tinaht.com-0066FF?style=for-the-badge)](https://tinaht.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-tinaht-0077B5?style=for-the-badge&logo=linkedin)](https://linkedin.com/company/tinaht)
-[![Email](https://img.shields.io/badge/Email-info@tinaht.com-00CFFF?style=for-the-badge)](mailto:info@tinaht.com)
+[tinaht.com](https://tinaht.com) · [LinkedIn](https://www.linkedin.com/company/tinaht) · [Free 30-minute call](https://tinaht.com/contact)
 
-</div>
+## What we do
 
----
-
-## 🚀 What We Do
-
-| Service | Description |
-|---------|-------------|
-| 🤖 **AI Automation** | n8n-powered workflows that eliminate repetitive tasks |
-| 🐳 **DevOps & Docker** | Containerized infrastructure built for reliability |
-| 🌐 **Network Infrastructure** | Network design & consulting |
-| 🔒 **Cybersecurity** | Practical security assessments for growing businesses |
-| ⚡ **Web Performance** | Faster load times & stronger Core Web Vitals |
-
----
-
-## 📍 Based in Littleton, MA
-Serving startups and SMBs across New England and beyond.
-
-> *"One partner for your entire tech stack."*
+| Service | What it covers |
+|---|---|
+| [Managed IT](https://tinaht.com/services/managed-it) | IT support, backups and monitoring for offices of 1 to 50 people |
+| [AI Automation](https://tinaht.com/services/ai-automation) | n8n workflows that connect your apps and stop copying data by hand |
+| [AI Setup](https://tinaht.com/services/ai-setup) | AI on a machine in your office or in a cloud account you own |
+| [Managed Hosting](https://tinaht.com/services/managed-hosting) | Docker hosting with deployments, monitoring and backups handled |
+| [Network Consulting](https://tinaht.com/services/network-consulting) | Office networks, Wi-Fi, VLANs and firewalls |
