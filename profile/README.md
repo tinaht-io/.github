@@ -13,3 +13,7 @@ Managed IT, AI automation and hosting for small businesses across New England. W
 | [AI Setup](https://tinaht.com/services/ai-setup) | AI on a machine in your office or in a cloud account you own |
 | [Managed Hosting](https://tinaht.com/services/managed-hosting) | Docker hosting with deployments, monitoring and backups handled |
 | [Network Consulting](https://tinaht.com/services/network-consulting) | Office networks, Wi-Fi, VLANs and firewalls |
+
+## Free n8n templates
+
+Workflows we used to run ourselves, cleaned up for anyone to use: [tinaht-io/n8n-templates](https://github.com/tinaht-io/n8n-templates). MIT licensed.
